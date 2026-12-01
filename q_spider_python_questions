@@ -396,6 +396,22 @@ while j==0:
     
     else:
         print("enter the valid strong password")  
+13. to validate random otp generated if not correct generate otp continuosly
+
+    import random
+i=0
+while i==0:
+    ot =random.randrange(100000 ,500000)
+    print(ot)
+    otp = eval(input("enter the otp"))
+    if otp == ot:
+        print("correct otp")
+        i=1
+    else:
+        print("enter valid otp")
+-------------------------------------------------------------------------------------------------------------------
+Intermediate statement
+break
 
       
 -------------------------------------------------------------------------------------------------------------
