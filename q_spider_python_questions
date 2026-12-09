@@ -498,6 +498,84 @@ if sum == c:
 else:
    print("not a armstrong")
 ---------------------------------------------------------------------------------------------------------------------- 
+patterns 
+1.diagonal pattern(left  to right)
+for i in range(1,6):
+    for j in range(1,6):
+        if i == j:
+            print('*',end=' ')
+        else:
+            print(' ',end=' ')
+    print()
+2.hollow pattern
+n = int(input("enter the end value"))
+for i in range(0,n):
+    for j in range(0,n):
+        if i==0 or i==n-1 or j==0 or j==n-1:
+            print('*',end=' ')
+        else:
+            print(' ',end=' ')
+    print()
+3.right angled triangle
+for i in range(6):
+    for j in range(6):
+        if i>=j:
+            print('*',end=' ')
+        else:
+            print(' ',end= ' ' )
+    print()
+4.inverse right triangle
+for i in range(7):
+    for j in range(7):
+        if i<=j:
+            print('*',end=' ')
+        else:
+            print(' ',end=' ')
+    print()
+5.square star pattern
+for i in range(7):
+    for j in range(7):
+         print('*',end=' ')
+    print()
+6.left alligned triange
+n = int(input("enter the end value"))
+for i in range(n):
+    for j in range(n):
+        if i + j >= n+1:
+            print('*',end=' ')
+        else:            
+            print(' ',end=' ')
+    print()
+7. inverted left alligned triangle 
+n =int(input("enter the stop value"))
+for i in range(n):
+    for j in range(n):
+        if i + j <= n-1:
+            print('*',end=' ')
+        else:
+            print(' ',end=' ')
+    print()
+8.plus pattern 
+n=int(input("enter the n value"))
+for i  in range(n):
+    for j in range(n):
+        if i==n//2 or j ==n//2:
+            print('*',end=' ')
+        else:
+            print(' ',end=' ')
+    print()
+9.pyramid pattern 
+n = int(input("enter the stop value"))
+u = n//2
+for i in range(n):
+    for j in range(n):
+        if i==u:
+            print('*',end=' ')
+        else:
+            print(' ',end=' ')
+    u=u+1
+    print()
+        
 
 
 
