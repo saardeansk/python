@@ -575,6 +575,39 @@ for i in range(n):
             print(' ',end=' ')
     u=u+1
     print()
+1.num
+g =1
+for i in range(1,6):
+    for j in range(1,6):
+        if i>=j:
+            print(g,end=' ')
+            g=g+1
+        else:
+            print(' ',end=' ')
+    print()
+2.to print number in increament order
+for i in range(1,6):
+    g = i
+    for j in range(1,6):
+        if i>=j:
+            print(g,end=' ')
+            g=g+1
+        else:
+            print(' ',end=' ')
+    print()
+3.to print abcd
+
+for i in range(6):
+    g ='A'
+    for j in range(6):
+        if i<=j:
+            print(g,end =' ')
+            g=chr(ord(g)+1)
+        else:
+           print(' ',end=' ')
+        
+    print()
+        
         
 
 
