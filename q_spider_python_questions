@@ -31,6 +31,17 @@ if s.isdigit():
 8.check whether the given integer is multiple of 3
 if s % 3 == 0:
 	print("the given integer is multiple of 3")
+9.to check whether :rule1 first letter first word is equal to last letter of second word and rule2 last letter of first word is equal to first leeter of second word
+
+(using casefold(mphasis)) otherwise convert both the words to lowercase or uppercase
+
+a=input("enter the data")
+b=input("enter the data")
+if a[len(a)-1].casefold()==b[0].casefold() and a[0].casefold()==b[len(b)-1].casefold():
+    print("connected")
+else:
+    print("disconnected")
+
 -----------------------------------------------------------------------------------------------------------
 
 date :19-11-26 (if else)
