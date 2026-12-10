@@ -421,6 +421,77 @@ while i==0:
     else:
         print("enter valid otp")
 -------------------------------------------------------------------------------------------------------------------
+ for loop
+comparing to the while loop not need to intiate the variables and  not need to increament the data , additional using the range function
+
+
+1.extract the vowels from the string.
+d =input("enter the data")
+m=''
+for i in d:
+    if i in 'aeiouAEIOU':
+        m=m+i
+print(m)
+
+
+2.replace the space into underscore in the string.
+y = input("enter the string")
+m = ''
+for i in y:
+    if i == ' ':
+        m=m+'_'
+    else:
+        m=m+i
+print(m)
+
+3.check whether the given string is palindrome or not.
+o = input("enter the data")
+l=''
+for i in o:
+    l=i+l
+if l==o:
+    print("palindrome")
+else:
+    print("not a palindrome")
+
+4.remove duplicate from list.
+o =eval(input("enter the list data"))
+i=[]
+for j in range(len(o)):
+    if o[j] not in i:
+        i.append(o[j])
+print(i)
+
+5.ip:[12,'python',65,'hello']
+ op:{python:6,hello:5}
+o = eval(input("enter the data"))
+op={}
+for i in range(len(o)):
+    if type(o[i])== str:
+        op[o[i]]=len(o[i])
+print(op)
+6.ip='how are you'
+op ={how:3,are:3,you:3}
+o =input("enter the string")
+op={}
+l=''
+for i in o:
+    if i ==' ':
+        op[l]=len(l)
+        l=''
+    else:
+        l=l+i
+op[l]=len(l)
+print(op)
+
+7. To extract  all integer which is multiply by 3 and must in three digit"""
+o = eval(input("enter the list"))
+u=[]
+for i in range(len(o)):
+    if type(o[i])==int and o[i] > 99 and o[i] < 1000 and o[i] % 3==0:
+        u.append(o[i])
+print(u)
+----------------------------------------------------------------------------------------------------------
 Intermediate statement
 break
 
