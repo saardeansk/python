@@ -1,0 +1,15 @@
+
+2295. Replace Elements in an Array
+
+for i in range(len(nums)):
+    index ={}
+    index[nums[i]]=i
+for j in range(len(operations)):
+    o = operations[j][0]
+    n = operations[j][1]
+    p = index[o]
+    nums[p] = n
+    del index[o]
+    index[n]=p
+return nums
+-----------------------------------------
