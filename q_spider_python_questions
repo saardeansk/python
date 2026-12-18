@@ -773,7 +773,58 @@ print(res)
 
 res = {(i,j) for i,j in enumerate(eval(input("enter the data")))}
 print(res)
-        
+------------------------------------------------------------------------------------------------------------
+Functions (user defined)
+ 
+17-12-2026
+1. To check whether the given number is armstrong number or not 
+
+def arm(a):
+    m=0
+    k=int(a)
+    for i in range(len(a)):
+        m = m +int(a[i])**len(a)
+    return(m==k)
+a=input("enter the number")
+print(arm(a))
+
+2.To check whether the given number is strong number or not .
+
+def strongnum(s):
+    m=0
+    k=int(s)
+    for  i in range(len(s)):
+        n = 1
+        f = int(s[i])
+        for j in range(1,f+1):
+            n=n*j  
+        m = m + n
+    return(m==k)
+print(strongnum(input("enter the data")))
+
+3.To check whether  the given number is perfect number or not.
+
+def perfect(s):
+    t = 0
+    for i in range(1,int(s)):
+        if int(s)%i == 0:
+            t = t + i
+    return(t==int(s))
+print(perfect(input("enter the data")))
+
+4. fibonacci series 
+"""
+def fibonacci(n):
+    a=0
+    b=1
+    c=0
+    for i in range(n):
+        print(a)
+        a=b+c
+        c=b
+        b=a  
+    return
+print(fibonacci(int(input("enter the fibonacci number until"))))
         
 
 
