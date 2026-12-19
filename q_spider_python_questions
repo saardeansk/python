@@ -776,6 +776,18 @@ print(res)
 ------------------------------------------------------------------------------------------------------------
 Functions (user defined)
  
+practise important questions
+1.fibonacci series 
+sum of previos two elements and store as next element
+2.factorial
+start from 1 and multiply all the number until the given number
+3.armstrong number
+the given numbers (each digit which exponantation of len of digits given number) and add all of them it should be equal to the given number
+4.strong number
+the sum of factorial of each digit and it should equal to the given number
+5.perfect number
+the  sum of number which is  divisible by previous number  of given it should equal to the given number.
+
 17-12-2026
 1. To check whether the given number is armstrong number or not 
 
@@ -839,6 +851,7 @@ def check_fibonacci(f):
         b=c
     return(a==f)
 print(check_fibonacci(int(input("enter the number to check"))))
+
 --------------------------------------------------------------------------------------------------------------------
         
 
