@@ -825,6 +825,21 @@ def fibonacci(n):
         b=a  
     return
 print(fibonacci(int(input("enter the fibonacci number until"))))
+
+5.chech the given number is the fibonacci series."""
+
+def check_fibonacci(f):
+    a=0
+    b=1
+    if f < 0:
+        return false
+    while a<f :  
+        c=a+b
+        a=b
+        b=c
+    return(a==f)
+print(check_fibonacci(int(input("enter the number to check"))))
+--------------------------------------------------------------------------------------------------------------------
         
 
 
